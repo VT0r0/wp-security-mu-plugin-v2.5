@@ -2,7 +2,7 @@
 
 ### WordPress Authentication Monitoring & Security Intelligence
 
-![Version](https://img.shields.io/badge/version-2.6-blue)
+![Version](https://img.shields.io/badge/version-2.5-blue)
 ![Platform](https://img.shields.io/badge/platform-WordPress-21759B)
 ![Type](https://img.shields.io/badge/type-MU--Plugin-green)
 ![Repository](https://img.shields.io/badge/repository-Project%20Showcase-orange)
