@@ -75,8 +75,6 @@ The plugin source code, internal security mechanisms, deployment scripts and inf
 
 Custom Development | WordPress Security | Infrastructure Automation | Security Monitoring
 
-- Website: [www.ctechdigital.com](https://www.ctechdigital.com)
-- Contact: [support@ctechdigital.com](mailto:info@ctechdigital.com)
 
 ---
 
