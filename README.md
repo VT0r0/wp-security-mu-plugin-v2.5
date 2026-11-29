@@ -17,7 +17,7 @@ Developed by **CTechDigital.com (VT)**, the project is designed to provide an ad
 
 ## Dashboard Preview
 
-![WP Login Logger Enhanced – Security Monitoring Dashboard](./assets/security-dashboard.png)
+![WP Login Logger Enhanced – Security Monitoring Dashboard](./assets/images/security-dashboard.png)
 
 *WordPress-integrated security monitoring and authentication activity dashboard.*
 
